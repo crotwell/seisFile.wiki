@@ -1,6 +1,6 @@
 # Introduction #
 
-Miniseed support is good for straight miniseed, ie only binary "data records" and no ascii "control records". It is less complete for the control blockettes in full SEED. SeisFile also does not include routines to decompress seed data directly, please see the [SeedCodec project](http://code.google.com/p/seedcodec/) for these routines.
+Miniseed support is good for straight miniseed, ie only binary "data records" and no ascii "control records". It is less complete for the control blockettes in full SEED. SeisFile also does not include routines to decompress seed data directly, please see the [SeedCodec project](/crotwell/seedcodec/) for these routines.
 
 # Example #
 
@@ -29,7 +29,7 @@ public List<DataRecord> readFile(String filename) throws IOException, SeedFormat
     }
 ```
 
-Here is an example of combining miniseed data records into a single float array using the [/p/seedcodec seedcodec] package to do the decompression. Given most seismic data is integral counts, you might choose an
+Here is an example of combining miniseed data records into a single float array using the [seedCodec](/crotwell/seedCodec) package to do the decompression. Given most seismic data is integral counts, you might choose an
 int array instead. Obviously this is the bare minimum as you would
 want to do checks to make sure all data records were from the same
 channel, that there were no gaps or overlaps, sampling rate is the
@@ -105,4 +105,4 @@ public class MiniSeedToFloatArray {
 
 ## Writing ##
 
-An example of progromatically creating miniseed records and writing them out is in the [examples](https://code.google.com/p/seisfile/source/browse/src/example/java/edu/sc/seis/seisFile/example/WriteMiniSeed.java).
+An example of programmatically creating miniseed records and writing them out is in the [examples](/crotwell/seisFile/blob/master/src/example/java/edu/sc/seis/seisFile/example/WriteMiniSeed.java).
