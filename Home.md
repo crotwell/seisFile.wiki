@@ -1,6 +1,7 @@
 SeisFile is a library for reading and writing seismic file formats in java. See the [wiki](https://github.com/crotwell/seisFile/wiki/Intro) for more information.
 
-**[Downloads](http://www.seis.sc.edu/downloads/seisFile/)** are now hosted at the University of South Carolina due to Google ending support for downloads.
+**[Downloads](http://www.seis.sc.edu/downloads/seisFile/)** are now hosted at the University of South Carolina due to Google ending support for downloads. [SeisFile](https://mvnrepository.com/artifact/edu.sc.seis/seisFile) is also available from [maven central](https://search.maven.org/#search%7Cga%7C1%7CseisFile).
+as group: 'edu.sc.seis' artifact: 'seisFile'.
 
 See also the [IRIS SeisCode page.](https://seiscode.iris.washington.edu/projects/seisfile)
 
