@@ -30,4 +30,3 @@
     * [Splitting miniseed](SplitMseed)
     * [Read from WaveServer](waveserver)
   * [maven](Maven)
-  * [Javadocs](http://wiki.seisfile.googlecode.com/hg/javadoc/index.html)

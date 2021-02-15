@@ -1,6 +1,6 @@
 # Introduction #
 
-SeisFile supports both reading and writing of IRIS-style sync files. Sync file related code is in the [edu.sc.seis.seisFile.syncFile package](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/syncFile/).
+SeisFile supports both reading and writing of IRIS-style sync files. Sync file related code is in the [edu.sc.seis.seisFile.syncFile package](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/syncFile/).
 
 
 # Examples #

@@ -4,7 +4,7 @@ fdsndataselect is an example client for the new IRIS FDSN DataSelect web service
 
 # Java Example #
 
-An example of using the FDSN dataselect web service from within your own code is shown in src/example/java/edu/sc/seis/seisFile/example/FDSNDataSelect.java. This uses [FDSNDataSelectQueryParams](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/fdsnws/FDSNDataSelectQueryParams.java) to build the query and [FDSNDataSelectQuerier](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/fdsnws/FDSNDataSelectQuerier.java) to connect to the server and execute the query.
+An example of using the FDSN dataselect web service from within your own code is shown in [src/example/java/edu/sc/seis/seisFile/example/FDSNDataSelect.java](/crotwell/seisFile/tree/seisfile1.8/src/example/java/edu/sc/seis/seisFile/example/FDSNDataSelect.java). This uses [FDSNDataSelectQueryParams](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/fdsnws/FDSNDataSelectQueryParams.java) to build the query and [FDSNDataSelectQuerier](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/fdsnws/FDSNDataSelectQuerier.java) to connect to the server and execute the query.
 
 # Example #
 

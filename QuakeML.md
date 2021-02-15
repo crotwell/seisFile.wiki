@@ -5,7 +5,7 @@ SeisFile supports the FDSN Event web service and parsing of [QuakeML ](https://q
 
 # Example #
 
-Reading an QuakeML file from an FDSN event web service could be done like [this](http://code.google.com/p/seisfile/source/browse/src/example/java/edu/sc/seis/seisFile/example/FDSNEvent.java):
+Reading an QuakeML file from an FDSN event web service could be done like [this](/crotwell/seisFile/tree/seisfile1.8/src/example/java/edu/sc/seis/seisFile/example/FDSNEvent.java):
 ```
 
             FDSNEventQueryParams queryParams = new FDSNEventQueryParams();

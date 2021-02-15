@@ -5,11 +5,11 @@ SeisFile supports the [FDSN Station web service](http://service.iris.edu/fdsnws/
 
 # Java Example #
 
-An example of using the FDSN station web service from within your own code is shown in http://code.google.com/p/seisfile/source/browse/src/example/java/edu/sc/seis/seisFile/example/FDSNStation.java. This uses [FDSNStationQueryParams](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/fdsnws/FDSNStationQueryParams.java) to build the query and [FDSNStationQuerier](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/fdsnws/FDSNStationQuerier.java) to connect to the server and execute the query.
+An example of using the FDSN station web service from within your own code is shown in /crotwell/seisFile/tree/seisfile1.8/src/example/java/edu/sc/seis/seisFile/example/FDSNStation.java. This uses [FDSNStationQueryParams](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/fdsnws/FDSNStationQueryParams.java) to build the query and [FDSNStationQuerier](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/fdsnws/FDSNStationQuerier.java) to connect to the server and execute the query.
 
 # Example #
 
-An client for the FDSN station web service is in [src/main/java/edu/sc/seis/seisFile/fdsnws/StationClient.java](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/fdsnws/StationClient.java). For example:
+An client for the FDSN station web service is in [src/main/java/edu/sc/seis/seisFile/fdsnws/StationClient.java](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/fdsnws/StationClient.java). For example:
 ```
 bin/fdsnstation -n IU -s BBSR --level channel
 ```

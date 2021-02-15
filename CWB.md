@@ -1,6 +1,8 @@
 # Introduction #
 
-An example of support for the USGS CWB service is in [src/main/java/edu/sc/seis/seisFile/usgsCWB/Client.java](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/usgsCWB/Client.java) which can also be run as a client. See the [miniseed](http://code.google.com/p/seisfile/wiki/MiniSeed) section for an example of how to process the returned miniseed data records.
+
+
+An example of support for the USGS CWB service is in [/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/usgsCWB/Client.java](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/usgsCWB/Client.java) which can also be run as a client. See the [miniseed](MiniSeed) section for an example of how to process the returned miniseed data records.
 
 
 # Example #

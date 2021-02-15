@@ -1,6 +1,6 @@
 # Introduction #
 
-winstonclient is an example client for direct access of a Winston style MySQL database that returns [miniseed](http://code.google.com/p/seisfile/wiki/MiniSeed) data or a syncfile. See the [miniseed](http://code.google.com/p/seisfile/wiki/MiniSeed) section for an example of how to process the returned miniseed data records.
+winstonclient is an example client for direct access of a Winston style MySQL database that returns [miniseed](MiniSeed) data or a syncfile. See the [miniseed](MiniSeed) section for an example of how to process the returned miniseed data records.
 
 The network, station, location and channel arguments accept regular expressions. Also, a lone asterisk, '**', is converted to the regular expression '.**'.
 

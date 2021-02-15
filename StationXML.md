@@ -5,7 +5,7 @@ SeisFile supports parsing of [FDSN StationXML ](http://www.fdsn.org/xml/station/
 
 # Example #
 
-Reading an stationXML file from an FDSN station web service could be done like [this](http://code.google.com/p/seisfile/source/browse/src/example/java/edu/sc/seis/seisFile/example/FDSNStation.java):
+Reading an stationXML file from an FDSN station web service could be done like [this](/crotwell/seisFile/tree/seisfile1.8/src/example/java/edu/sc/seis/seisFile/example/FDSNStation.java):
 ```
 
             FDSNStationQueryParams queryParams = new FDSNStationQueryParams();

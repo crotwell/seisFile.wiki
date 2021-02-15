@@ -1,11 +1,11 @@
 # Introduction #
 
-mseedlh is an example client for parsing and printing the contents of a [miniseed](http://code.google.com/p/seisfile/wiki/MiniSeed) data file, and to a limited extent full seed. See the [miniseed](http://code.google.com/p/seisfile/wiki/MiniSeed) section for an example of how to process the returned miniseed data records.
+mseedlh is an example client for parsing and printing the contents of a [miniseed](MiniSeed) data file, and to a limited extent full seed. See the [miniseed](MiniSeed) section for an example of how to process the returned miniseed data records.
 
 
 # Example #
 
-An example is in [src/main/java/edu/sc/seis/seisFile/mseed/ListHeader.java](https://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/mseed/ListHeader.java) which can also be run as a client. For example:
+An example is in [src/main/java/edu/sc/seis/seisFile/mseed/ListHeader.java](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/mseed/ListHeader.java) which can also be run as a client. For example:
 ```
 bin/mseedlh test.mseed
     DataRecord      seq=1 type=D cont=false

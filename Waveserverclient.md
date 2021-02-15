@@ -1,6 +1,6 @@
 # Introduction #
 
-waveserverclient is an example client for access to a Earthworm WaveServer or Winston WaveServer that returns [miniseed](http://code.google.com/p/seisfile/wiki/MiniSeed) data or a syncfile. See the [miniseed](http://code.google.com/p/seisfile/wiki/MiniSeed) section for an example of how to process the returned miniseed data records.
+waveserverclient is an example client for access to a Earthworm WaveServer or Winston WaveServer that returns [miniseed](MiniSeed) data or a syncfile. See the [miniseed](MiniSeed) section for an example of how to process the returned miniseed data records.
 
 A listing of available channels, as well as their latency, can be retrieved using the --menu option.
 
@@ -10,7 +10,7 @@ Compression via the Steim1 algorithm can be done with the --stiem1 flag and the 
 
 To list the available channels:
 ```
-bin/waveserverclient --menu -h eeyore.seis.sc.edu -p 16022 
+bin/waveserverclient --menu -h eeyore.seis.sc.edu -p 16022
 ```
 
 and to retrieve miniseed data:

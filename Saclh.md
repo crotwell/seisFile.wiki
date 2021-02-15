@@ -5,7 +5,7 @@ saclh is an example client that prints the header of a SAC file.
 
 # Example #
 
-An example is in [src/main/java/edu/sc/seis/seisFile/sac/ListHeader.java](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/sac/ListHeader.java) which can also be run as a client. For example:
+An example is in [src/main/java/edu/sc/seis/seisFile/sac/ListHeader.java](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/sac/ListHeader.java) which can also be run as a client. For example:
 ```
 bin/saclh test.sac
 
@@ -46,5 +46,3 @@ and the usage is:
 ```
 bin/saclh filename.sac
 ```
-
-

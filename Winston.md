@@ -1,6 +1,6 @@
 # Introduction #
 
-Support for the Winston database format is included in the [edu.sc.seis.seisFile.winston](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/winston) package. The [edu.sc.seis.seisFile.winston.WinstonClient](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/winston/WinstonClient.java) class is an example client application.
+Support for the Winston database format is included in the [edu.sc.seis.seisFile.winston](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/winston) package. The [edu.sc.seis.seisFile.winston.WinstonClient](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/winston/WinstonClient.java) class is an example client application.
 
 The client can extract tracebuf2 data, and convert it to miniseed. Also via the syncFile package it can extract an IRIS-style syncfile.
 

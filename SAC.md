@@ -1,6 +1,6 @@
 # Introduction #
 
-SeisFile supports both reading of binary SAC datafiles, as well as poles and zeros. SAC file related code is in the [edu.sc.seis.seisFile.sac package](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/sac/).
+SeisFile supports both reading of binary SAC datafiles, as well as poles and zeros. SAC file related code is in the [edu.sc.seis.seisFile.sac package](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/sac/).
 
 
 # Examples #

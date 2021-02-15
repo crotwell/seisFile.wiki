@@ -1,6 +1,6 @@
 # Introduction #
 
-Support for [LISS](http://aslwww.cr.usgs.gov/Seismic_Data/connect.htm) is included in the [edu.sc.seis.seisFile.liss](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/liss) package. The [edu.sc.seis.seisFile.liss.Client](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/liss/Client.java) class is an example client application. LISS is largely just a socket connection over which miniseed is sent, so this relies heavily on the [miniseed](http://code.google.com/p/seisfile/wiki/MiniSeed) part of seisFile. See the [miniseed](http://code.google.com/p/seisfile/wiki/MiniSeed) section for an example of how to process the returned miniseed data records.
+Support for [LISS](http://aslwww.cr.usgs.gov/Seismic_Data/connect.htm) is included in the [edu.sc.seis.seisFile.liss](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/liss) package. The [edu.sc.seis.seisFile.liss.Client](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/liss/Client.java) class is an example client application. LISS is largely just a socket connection over which miniseed is sent, so this relies heavily on the [miniseed](MiniSeed) part of seisFile. See the [miniseed](MiniSeed) section for an example of how to process the returned miniseed data records.
 
 # Example #
 

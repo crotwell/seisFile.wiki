@@ -5,11 +5,11 @@ SeisFile supports the [FDSN Event web service](http://service.iris.edu/fdsnws/ev
 
 # Java Example #
 
-An example of using the FDSN event web service from within your own code is shown in http://code.google.com/p/seisfile/source/browse/src/example/java/edu/sc/seis/seisFile/example/FDSNEvent.java. This uses [FDSNEventQueryParams](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/fdsnws/FDSNEventQueryParams.java) to build the query and [FDSNEventQuerier](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/fdsnws/FDSNEventQuerier.java) to connect to the server and execute the query.
+An example of using the FDSN event web service from within your own code is shown in /crotwell/seisFile/tree/seisfile1.8/src/example/java/edu/sc/seis/seisFile/example/FDSNEvent.java. This uses [FDSNEventQueryParams](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/fdsnws/FDSNEventQueryParams.java) to build the query and [FDSNEventQuerier](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/fdsnws/FDSNEventQuerier.java) to connect to the server and execute the query.
 
 # Example #
 
-An client for the FDSN event web service is in [src/main/java/edu/sc/seis/seisFile/fdsnws/EventClient.java](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/fdsnws/EventClient.java). For example:
+An client for the FDSN event web service is in [src/main/java/edu/sc/seis/seisFile/fdsnws/EventClient.java](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/fdsnws/EventClient.java). For example:
 ```
 bin/fdsnevent -b 2013 -e 2013 -m 7
 ```

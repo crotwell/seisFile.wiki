@@ -4,7 +4,7 @@
 
 stationxmlclient is an example client for the [IRIS ws-station web service](http://www.iris.edu/ws/station) as well as for reading StationXML files.
 
-[Client source code](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/stationxml/StationXMLClient.java).
+[Client source code](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/stationxml/StationXMLClient.java).
 
 
 # Example #

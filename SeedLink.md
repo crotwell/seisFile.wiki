@@ -1,6 +1,6 @@
 # Introduction #
 
-Support for SeedLink is included in the [edu.sc.seis.seisFile.seedlink](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/seedlink) package. The [edu.sc.seis.seisFile.seedlink.Client](http://code.google.com/p/seisfile/source/browse/src/main/java/edu/sc/seis/seisFile/seedlink/Client.java) class is an example client application. See the [miniseed](http://code.google.com/p/seisfile/wiki/MiniSeed) section for an example of how to process the returned miniseed data records.
+Support for SeedLink is included in the [edu.sc.seis.seisFile.seedlink](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/seedlink) package. The [edu.sc.seis.seisFile.seedlink.Client](/crotwell/seisFile/tree/seisfile1.8/src/main/java/edu/sc/seis/seisFile/seedlink/Client.java) class is an example client application. See the [miniseed](MiniSeed) section for an example of how to process the returned miniseed data records.
 
 
 # Example #
