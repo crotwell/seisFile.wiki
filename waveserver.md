@@ -1,3 +1,6 @@
+# Note: #
+This functionality is deprecated and will be removed in the seisFile 2.0 release. If you wish to continue to use it, see the last 1.x release, which was 1.8.6.
+
 # Introduction #
 
 A simple script to read tracebufs from a waveserver, convert them to miniseed, and print out the header information, and save the result to a file. This is an example of using seisFile with a JVM based scripting language like [Groovy](http://groovy.codehaus.org), which you need to install first.
@@ -21,13 +24,13 @@ end = new Date(begin.getTime()+300*1000)
 outFile = new DataOutputStream(new BufferedOutputStream(new FileOutputStream("waveserverData.mseed")));
 
 traceBufList = ws.getTraceBuf('CO', 'CASEE', '00', 'HHZ', begin, end)
-traceBufList.each { tb -> 
+traceBufList.each { tb ->
    mseed = tb.toMiniSeed(12, false)
    mseed.each { msrecord ->
        msrecord.write(outFile)
        println msrecord
    }
-} 
+}
 ```
 
 To run this script:

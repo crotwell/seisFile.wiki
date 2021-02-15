@@ -1,3 +1,6 @@
+# Note: #
+This functionality is deprecated and will be removed in the seisFile 2.0 release. If you wish to continue to use it, see the last 1.x release, which was 1.8.6.
+
 ## **Note: the IRIS ws-station service has been replaced by the FDSN Station web service. Please use the FDSNStation client instead.** ##
 
 # Introduction #

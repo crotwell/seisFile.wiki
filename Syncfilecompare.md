@@ -1,3 +1,6 @@
+# Note: #
+This functionality is deprecated and will be removed in the seisFile 2.0 release. If you wish to continue to use it, see the last 1.x release, which was 1.8.6.
+
 # Introduction #
 
 syncfilecompare is an example client that compares two syncfiles, producing three output syncfiles per channel corresponding to time windows that are in both, only in the first and only in the second. Additionally, a [GMT](http://gmt.soest.hawaii.edu/) script can be output that generates a plot of the three sync files.

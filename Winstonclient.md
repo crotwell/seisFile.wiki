@@ -1,3 +1,6 @@
+# Note: #
+This functionality is deprecated and will be removed in the seisFile 2.0 release. If you wish to continue to use it, see the last 1.x release, which was 1.8.6.
+
 # Introduction #
 
 winstonclient is an example client for direct access of a Winston style MySQL database that returns [miniseed](MiniSeed) data or a syncfile. See the [miniseed](MiniSeed) section for an example of how to process the returned miniseed data records.
